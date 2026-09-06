@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LLD/Design Problems/Car Rental.md",
+                "file": "LLD/Design Patterns/Behavioral/chain-of-responsibility.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Car Rental"
+              "title": "chain-of-responsibility"
             }
           }
         ]
@@ -187,19 +187,20 @@
   },
   "active": "047ed55b489d4143",
   "lastOpenFiles": [
-    "LLD/CODE/CarRental/Vehicle/DateInterval.class",
-    "LLD/CODE/CarRental/Payment/PaymentManager.class",
-    "LLD/CODE/CarRental/Billing/BillingManager.class",
-    "LLD/CODE/CarRental/Reservation/ReservationManager.class",
-    "LLD/CODE/CarRental/Location.class",
-    "LLD/CODE/CarRental/User.class",
-    "LLD/CODE/CarRental/Store.class",
-    "LLD/CODE/CarRental/VehicleRentalSystem.class",
-    "LLD/CODE/CarRental/Payment/UPIPaymentStrategy.class",
-    "LLD/CODE/CarRental/Payment/PaymentStrategy.class",
-    "LLD/CODE/CarRental/Payment/PaymentMode.class",
-    "LOCKS/Synchronized Method.md",
+    "LLD/CODE/ChainOfResponsibilityPattern/DebugLogProcessor.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/InfoLogProcessor.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/ErrorLogProcessor.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/FatalLogProcessor.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/LogLevel.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/LogProcessor.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/Main.class",
+    "LLD/CODE/ChainOfResponsibilityPattern/Main.java",
+    "LLD/CODE/ChainOfResponsibilityPattern/FatalLogProcessor.java",
+    "LLD/CODE/ChainOfResponsibilityPattern/DebugLogProcessor copy.java",
+    "LLD/CODE/ChainOfResponsibilityPattern/ErrorLogProcessor.java",
     "LLD/Design Problems/Car Rental.md",
+    "LLD/Design Patterns/Behavioral/chain-of-responsibility.md",
+    "LOCKS/Synchronized Method.md",
     "Pessimistic Locking.md",
     "LOCKS/In-Memory Distributed Locking.md",
     "LOCKS/Optimistic Lock.md",
@@ -226,7 +227,6 @@
     "LLD/SOLID/Liskov Substitution Principle.md",
     "LLD/SOLID/Dependency Inversion Principle.md",
     "LLD/SOLID/Interface Segregation Principle.md",
-    "LLD/SOLID/Open or Closed Principle (OCP).md",
     "Images/Pasted image 20260719235801.png",
     "Images/Pasted image 20260719235448.png",
     "Images/altair-prevent-split-brain.png",
