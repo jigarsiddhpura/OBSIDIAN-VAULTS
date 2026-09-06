@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "6aebdd0c6b2ddf42",
+        "id": "e8590fed1b378f59",
         "type": "tabs",
         "children": [
           {
-            "id": "701bd625d38a430e",
+            "id": "047ed55b489d4143",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "LLD/Design Problems/Elevator.md",
+                "file": "LLD/Design Problems/Car Rental.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Elevator"
+              "title": "Car Rental"
             }
           }
         ]
@@ -185,21 +185,30 @@
       "bases:Create new base": false
     }
   },
-  "active": "701bd625d38a430e",
+  "active": "047ed55b489d4143",
   "lastOpenFiles": [
-    "LLD/Design Problems/Tic Tac Toe.md",
+    "LLD/CODE/CarRental/Vehicle/DateInterval.class",
+    "LLD/CODE/CarRental/Payment/PaymentManager.class",
+    "LLD/CODE/CarRental/Billing/BillingManager.class",
+    "LLD/CODE/CarRental/Reservation/ReservationManager.class",
+    "LLD/CODE/CarRental/Location.class",
+    "LLD/CODE/CarRental/User.class",
+    "LLD/CODE/CarRental/Store.class",
+    "LLD/CODE/CarRental/VehicleRentalSystem.class",
+    "LLD/CODE/CarRental/Payment/UPIPaymentStrategy.class",
+    "LLD/CODE/CarRental/Payment/PaymentStrategy.class",
+    "LLD/CODE/CarRental/Payment/PaymentMode.class",
+    "LOCKS/Synchronized Method.md",
+    "LLD/Design Problems/Car Rental.md",
+    "Pessimistic Locking.md",
+    "LOCKS/In-Memory Distributed Locking.md",
+    "LOCKS/Optimistic Lock.md",
+    "pessimistic locking.md",
+    "Untitled.canvas",
+    "LOCKS/Pessimistic Lock.md",
     "LLD/Design Problems/Elevator.md",
+    "LLD/Design Problems/Tic Tac Toe.md",
     "LLD/Design Problems/Parking Lot.md",
-    "LLD/CODE/TicTacToe/Main.java",
-    "LLD/CODE/TicTacToe/Model/Cell.java",
-    "LLD/CODE/TicTacToe/Game.java",
-    "LLD/CODE/TicTacToe/Model/Board.java",
-    "LLD/CODE/TicTacToe/Model/Player.java",
-    "LLD/CODE/TicTacToe/Model/PlayingPieceO.java",
-    "LLD/CODE/TicTacToe/Model/PlayingPieceX.java",
-    "LLD/CODE/TicTacToe/Model/PieceType.java",
-    "LLD/CODE/TicTacToe/Model/PlayingPiece.java",
-    "LLD/CODE/TicTacToe/Model",
     "factory-and-abstract-factory.md",
     "LLD/Design Patterns/Creational/factory-and-abstract-factory pattern.md",
     "LLD/Design Patterns/Behavioral/observer-pattern.md",
@@ -218,18 +227,10 @@
     "LLD/SOLID/Dependency Inversion Principle.md",
     "LLD/SOLID/Interface Segregation Principle.md",
     "LLD/SOLID/Open or Closed Principle (OCP).md",
-    "LLD/SOLID/Single Responsibility Principle (SRP).md",
-    "Untitled.md",
-    "LLD/Design Patterns/Untitled.md",
     "Images/Pasted image 20260719235801.png",
     "Images/Pasted image 20260719235448.png",
-    "ALGORITHMS/Relevance Scoring (BM25 Algorithm).md",
-    "PROBLEMS/Double Booking.md",
-    "Inverted Index.md",
-    "TEMPLATES/TEMPLATE.md",
     "Images/altair-prevent-split-brain.png",
     "Images/detect-false-positive.png",
-    "PROBLEMS/MySQL High Availability (HA).md",
     "Images/high-availability-architecture.png",
     "Images/split-brain-mysql.png",
     "Pasted image 20251225235656.png"
