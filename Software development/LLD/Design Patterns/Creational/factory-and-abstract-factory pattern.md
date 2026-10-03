@@ -42,8 +42,8 @@ classDiagram
 
 > [!note] Two flavours — don't let this confuse you
 > 
-> - **Simple Factory** → what you'll actually see in most production codebases. Not one of the official 23 GoF patterns, but extremely common and pragmatic.
-> - **Factory Method** → the "textbook" GoF pattern. Uses inheritance/polymorphism properly.
+> - **Simple Factory** → what you'll actually see in most production codebases, extremely common and pragmatic.
+> - **Factory Method** → the "textbook" pattern. Uses inheritance/polymorphism properly.
 > 
 > Neither is "wrong." It's a trade-off between simplicity and extensibility — pick based on your use case, not because a book said so.
 
@@ -109,7 +109,7 @@ sequenceDiagram
 
 ## 3. Factory Method Pattern
 
-This is the "textbook" (GoF) version. Instead of one fat factory with a big `switch`, **each product gets its own dedicated factory**, and those factories share a common supertype.
+This is the "textbook" version. Instead of one fat factory with a big `switch`, **each product gets its own dedicated factory**, and those factories share a common supertype.
 
 ### Structure
 

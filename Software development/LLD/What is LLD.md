@@ -50,14 +50,14 @@ public class ConfigManager {
 
 Decides **how classes/objects are arranged** so a bigger problem is solved in a flexible way.
 
-- [[decorator-pattern]], Proxy, Composite, Adapter, Bridge, Facade, Flyweight
+- [[decorator-pattern]], [[proxy-pattern |Proxy Pattern]], Composite, Adapter, Bridge, Facade, Flyweight
 - Analogy: building a car — wheel, engine, headlights, steering are separate objects; structural patterns decide how they're wired together into "a car."
 
 ### 2.3 Behavioral — _how the skeleton behaves_
 
 Decides **how objects communicate/interact** and how responsibility is distributed once the skeleton (structure) exists.
 
-- State, [[strategy-pattern]], [[observer-pattern]], Chain of Responsibility, Template, Iterator, Interpreter, Command, Visitor, Mediator, Memento, Null Object
+- State, [[strategy-pattern |Strategy Pattern]], [[observer-pattern |Observer Pattern]], [[chain-of-responsibility |Chain of Responsibility]], Template, Iterator, Interpreter, Command, Visitor, Mediator, Memento, [[null-object-pattern |Null Object Pattern]]
 - Analogy: Class2 needs to talk to Class3 — does it call directly, or go through an orchestrator class? That coordination style is what behavioral patterns govern.
 
 

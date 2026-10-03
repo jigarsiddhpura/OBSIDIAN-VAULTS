@@ -4,6 +4,7 @@
 > [!tldr] A design pattern that passes a request along a chain of handler objects. Each handler independently decides to either **process the request** or **forward it to the next handler** in the chain. The pattern's core value is **decoupling the sender of a request from the object(s) that ultimately handle it** — the sender never needs to know which handler, if any, will process the request.
 
 ## 2. Real-World Motivating Examples
+![[Pasted image 20260907021502.png]]
 
 ### 2.1 Logging framework (primary worked example)
 
