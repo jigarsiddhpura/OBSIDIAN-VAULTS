@@ -57,7 +57,7 @@ Decides **how classes/objects are arranged** so a bigger problem is solved in a 
 
 Decides **how objects communicate/interact** and how responsibility is distributed once the skeleton (structure) exists.
 
-- State, [[strategy-pattern |Strategy Pattern]], [[observer-pattern |Observer Pattern]], [[chain-of-responsibility |Chain of Responsibility]], Template, Iterator, Interpreter, Command, Visitor, Mediator, Memento, [[null-object-pattern |Null Object Pattern]]
+- [[state-pattern |State]], [[strategy-pattern |Strategy]], [[observer-pattern |Observer]], [[chain-of-responsibility |Chain of Responsibility]], Template, Iterator, Interpreter, Command, Visitor, Mediator, Memento, [[null-object-pattern |Null Object]]
 - Analogy: Class2 needs to talk to Class3 — does it call directly, or go through an orchestrator class? That coordination style is what behavioral patterns govern.
 
 
