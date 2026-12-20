@@ -3,7 +3,7 @@
 
 # State Design Pattern
 
-> [!tldr] One-paragraph summary **State** is a _behavioral_ pattern that lets an object **change its behavior at runtime when its internal state changes**, by moving each state's behavior into its own class and having the object **delegate** to the _current_ state object. The object (the **Context**) never contains `if/switch` on "what mode am I in" - it just calls `state.operation(this)`, and the state object does the work **and decides the next state**. Recognize it by one question: _"Does an operation's legality or outcome depend on what phase the object is in, and do operations move it to another phase?"_
+> [!tldr] **State** is a _behavioral_ pattern that lets an object **change its behavior at runtime when its internal state changes**, by moving each state's behavior into its own class and having the object **delegate** to the _current_ state object. The object (the **Context**) never contains `if/switch` on "what mode am I in" - it just calls `state.operation(this)`, and the state object does the work **and decides the next state**. Recognize it by one question: _"Does an operation's legality or outcome depend on what phase the object is in, and do operations move it to another phase?"_
 
 ---
 

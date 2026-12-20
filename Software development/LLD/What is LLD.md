@@ -92,6 +92,26 @@ Has-a splits into two sub-types based on **lifecycle dependency**:
 |**Aggregation**|Weak|Objects can exist independently of each other|Hollow diamond + line|Library _has_ Books — if the library is destroyed, books still exist|
 |**Composition**|Strong|Child object's existence depends on the parent|Filled diamond + line|House _has_ Rooms — if the house is destroyed, rooms cease to exist|
 
+
+**The diamond end is called the "whole" (container/owner), and the plain end is called the "part" in the association/composition arrow**
+
+text
+
+```text
+Part  ─────────◇  Whole
+(start)       (end, diamond)
+```
+
+Read it from the diamond: the diamond-side class **has** the plain-side class(es).
+
+Example: `Directory ◇───── FileSystem` means "a Directory has FileSystems". The diamond is on `Directory` because it's the container.
+
+|Symbol|Name|Meaning|
+|---|---|---|
+|`◇─────` (hollow)|Aggregation|The whole has parts, but the parts can exist independently (a file can outlive a folder reference to it).|
+|`◆─────` (filled)|Composition|The whole owns the parts; if the whole is destroyed, the parts go with it.|
+
+![[Pasted image 20261218170701.png]]
 #### Aggregation example (weak — library doesn't manage book lifecycle)
 
 ```java

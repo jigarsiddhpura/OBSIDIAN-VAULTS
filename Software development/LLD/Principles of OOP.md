@@ -3,8 +3,6 @@
 
 **Bundling data with the methods that operate on it, and hiding internal state from outside interference.**
 
-python
-
 ```python
 class Portfolio:
     def __init__(self, cash: float):
@@ -27,8 +25,6 @@ class Portfolio:
 ### 2. Abstraction
 
 **Exposing only what's necessary, hiding implementation complexity behind a simple interface.**
-
-python
 
 ```python
 class MarketDataFeed(ABC):
@@ -180,8 +176,6 @@ Add a new venue (`LSERouter`) or a new notification channel (`SMSNotifier`) tomo
 
 **Different classes respond to the same method call in their own way — the caller doesn't need to know which concrete type it's dealing with.**
 
-python
-
 ```python
 def execute_orders(orders: list[Order], market_price: float):
     for order in orders:
@@ -193,8 +187,6 @@ def execute_orders(orders: list[Order], market_price: float):
 ```
 
 A cleaner polymorphic version avoids `isinstance` checks entirely by pushing the logic into each class:
-
-python
 
 ```python
 class LimitOrder(Order):

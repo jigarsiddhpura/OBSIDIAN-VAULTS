@@ -1,4 +1,4 @@
-
+	
 #walmart
 
 > [!tldr] Observer Pattern defines a one-to-many dependency between objects so that when one object (Subject/Observable) changes state, all its dependents (Observers) are notified and updated automatically — without the Subject needing to know their concrete types.

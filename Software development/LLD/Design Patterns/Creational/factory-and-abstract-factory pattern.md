@@ -192,6 +192,7 @@ Abstract Factory answers a **different question**: not "how do I build one produ
 > 1. **Abstract Factory built on Simple Factory** — each sub-factory is itself a simple (static) factory.
 > 2. **Abstract Factory built on Factory Method** — this is the canonical GoF version, where each concrete factory produces a _whole family_ of related products.
 
+> [!success] Rule of thumb for interviews Reach for **Abstract Factory** the moment you catch yourself thinking: _"these two-or-more products must always be created together, from the same variant/family, or the system will be in an inconsistent state."_ If products are independent of each other, plain **Factory Method** is enough — don't over-engineer.
 ### 4.1 Variant A — Built on Simple Factory
 
 **Scenario:** A car has two independent parts — `Interior` and `Exterior` — each available in `Economy` and `Luxury` variants.
@@ -275,7 +276,7 @@ classDiagram
     LuxuryCarFactory ..> LuxuryExterior : creates
 ```
 
-**The grouping is the whole point.** In plain Factory Method, you'd have `CarInteriorFactory` and `CarExteriorFactory` as two independent, unrelated hierarchies — nothing stops a caller from mixing an `EconomyInterior` with a `LuxuryExterior` by mistake. Abstract Factory eliminates that risk structurally: one call to `EconomyCarFactory` can _only_ ever produce economy-grade parts, together, guaranteed.
+>[!tip] **The grouping is the whole point.** In plain Factory Method, you'd have `CarInteriorFactory` and `CarExteriorFactory` as two independent, unrelated hierarchies — nothing stops a caller from mixing an `EconomyInterior` with a `LuxuryExterior` by mistake. Abstract Factory eliminates that risk structurally: one call to `EconomyCarFactory` can _only_ ever produce economy-grade parts, together, guaranteed.
 
 ### Grouping visual — Factory Method vs Abstract Factory
 
@@ -291,7 +292,6 @@ Abstract Factory (one factory per FAMILY):
     LuxuryCarFactory   -> Luxury Interior  + Luxury Exterior    (bundled, consistent)
 ```
 
-> [!success] Rule of thumb for interviews Reach for **Abstract Factory** the moment you catch yourself thinking: _"these two-or-more products must always be created together, from the same variant/family, or the system will be in an inconsistent state."_ If products are independent of each other, plain **Factory Method** is enough — don't over-engineer.
 
 ---
 
